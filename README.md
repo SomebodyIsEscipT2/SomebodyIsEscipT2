@@ -1,19 +1,21 @@
 ## Escipion Pedroza
 
-I build AI tools and multi-agent systems. Currently focused on agent orchestration, developer tooling, and shipping products that people actually use.
+I build AI tools and multi-agent systems. High school junior, working toward a CS degree — and shipping real software in the meantime.
 
 **What I'm working on**
-- Multi-agent orchestration — running a 4-agent system (planning, growth, technical ops, verification) as a daily driver
+- A local-first AI assistant (JARVIS-style, 71 tools) — years of daily-driver development, private repo
+- Multi-agent orchestration — running a coordinated agent system for engineering and business ops
 - Developer tooling for LLM cost and reliability
-- An iOS app, in progress
+- Founder of an automation business serving home-service contractors — real revenue, real customers
 
 **Stack**
-`Python` `TypeScript` `Java` `Swift` · LLM APIs, local inference (Ollama), FastAPI, React
+`Python` `TypeScript` `Swift` · LLM APIs, local inference (Ollama), FastAPI, React, Electron
 
 **Selected work**
 | Project | What it is |
 | --- | --- |
 | [google-code-review-ai](https://github.com/SomebodyIsEscipT2/google-code-review-ai) | AI code review engine — dual-model analysis + static analysis, 237 tests |
 | [AI-Database-Assistant](https://github.com/SomebodyIsEscipT2/AI-Database-Assistant) | SQL optimization and schema analysis across Postgres, MySQL, SQL Server, Oracle |
+| [VCorv Browser](https://github.com/SomebodyIsEscipT2/corv-chat) | AI-native workspace browser — spaces, isolated accounts, workspace-aware AI (archived) |
 
 **Reach me** — [escipionpedroza147@gmail.com](mailto:escipionpedroza147@gmail.com)
