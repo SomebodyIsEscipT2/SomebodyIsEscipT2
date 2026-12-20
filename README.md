@@ -16,7 +16,7 @@ I build AI tools and multi-agent systems. High school junior, working toward a C
 | --- | --- |
 | [baton](https://github.com/SomebodyIsEscipT2/baton) | One shared memory for Claude, ChatGPT and other assistants — a small MCP server on Cloudflare Workers + D1 |
 | [llm-eval-harness](https://github.com/SomebodyIsEscipT2/llm-eval-harness) | Eval framework for any LLM provider — scorers, regression diff, cost tracking. 95 tests, CI green |
-| [google-code-review-ai](https://github.com/SomebodyIsEscipT2/google-code-review-ai) | AI code review engine — dual-model analysis + static analysis, 237 tests |
+| [dual-review-ai](https://github.com/SomebodyIsEscipT2/dual-review-ai) | AI code review engine — dual-model analysis + static analysis, 237 tests |
 | [AI-Database-Assistant](https://github.com/SomebodyIsEscipT2/AI-Database-Assistant) | SQL optimization and schema analysis across Postgres, MySQL, SQL Server, Oracle |
 | [VCorv Browser](https://github.com/SomebodyIsEscipT2/corv-chat) | AI-native workspace browser — spaces, isolated accounts, workspace-aware AI (archived) |
 
