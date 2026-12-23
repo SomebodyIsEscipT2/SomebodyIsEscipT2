@@ -14,6 +14,7 @@ I build AI tools and multi-agent systems. High school junior, working toward a C
 **Selected work**
 | Project | What it is |
 | --- | --- |
+| [signoff](https://github.com/SomebodyIsEscipT2/signoff) | Claude Code plugin — AI agents work a task queue, a second AI reviews every change, and nothing reaches main until you ship it. 56 tests, CI green |
 | [baton](https://github.com/SomebodyIsEscipT2/baton) | One shared memory for Claude, ChatGPT and other assistants — a small MCP server on Cloudflare Workers + D1 |
 | [llm-eval-harness](https://github.com/SomebodyIsEscipT2/llm-eval-harness) | Eval framework for any LLM provider — scorers, regression diff, cost tracking. 95 tests, CI green |
 | [dual-review-ai](https://github.com/SomebodyIsEscipT2/dual-review-ai) | AI code review engine — dual-model analysis + static analysis, 237 tests |
